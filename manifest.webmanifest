@@ -1,0 +1,24 @@
+{
+  "name": "TEKORA Plan",
+  "short_name": "TEKORA Plan",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#081329",
+  "background_color": "#050b19",
+  "lang": "fa",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
